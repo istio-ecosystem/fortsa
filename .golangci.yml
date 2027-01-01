@@ -9,7 +9,7 @@ linters:
     - errcheck
     - ginkgolinter
     - gocognit
-    - goconst
+    #- goconst # too many false positives
     - gocyclo
     - govet
     - ineffassign
